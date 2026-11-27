@@ -1,3 +1,22 @@
+@font-face {
+  font-family: "Norse";
+  src:
+    url("fonts/Norse-Bold.woff2") format("woff2"),
+    url("fonts/Norse-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Norse";
+  src:
+    url("fonts/Norse.woff2") format("woff2"),
+    url("fonts/Norse.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
 * {
   margin: 0;
   padding: 0;
@@ -6,4 +25,48 @@
 body {
   font-family: "Roboto", "Helvetica", sans-serif;
 }
-/*     font-family: "Norse", sans-serif; */
+/*     */
+.container {
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+}
+.brand-panel {
+  background-image: url(imgs/img1.avif);
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 35%;
+}
+.brand-panel .logo {
+  display: flex;
+  flex-direction: row;
+  padding: 15px 20px;
+  align-items: center;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.575);
+  margin-top: 30%;
+  align-content: center;
+  justify-content: center;
+}
+.brand-panel .logo img {
+  width: 60px;
+}
+.brand-panel .logo h1 {
+  font-family: "Norse", sans-serif;
+  font-weight: bold;
+  font-size: 4rem;
+}
+.sign-up-form {
+  width: 65%;
+}
+.bottom-line {
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 12px;
+}
+.bottom-line a {
+  color: white;
+}
