@@ -4,12 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="css.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
-      rel="stylesheet"
-    />
+
     <title>Sign-up Form</title>
   </head>
   <body>
@@ -27,12 +22,11 @@
         <p>
           This is not a real online service! You know you need something like
           this in your life to help you realize your deepest dreams. Sign up now
-          to get started.
+          to get started. <span>You know you want to.</span>
         </p>
-        <p>You know you want to.</p>
-        <form action="">
-          <legend>let's do this</legend>
+        <form id="form" action="">
           <fieldset>
+            <legend>Let's do this !</legend>
             <div>
               <label for="first-name">first name</label>
               <input type="text" name="fname" id="first-name" required />
@@ -53,21 +47,33 @@
                 id="phone"
                 pattern="(\+213|0)[567]\d{8}"
                 title="Enter an algerian number"
-                value="+213"
+                placeholder="+213..."
               />
             </div>
             <div>
               <label for="pwd">password</label>
-              <input type="password" name="pwd" id="pwd" required />
+              <input
+                type="password"
+                name="pwd"
+                id="pwd"
+                minlength="8"
+                required
+              />
             </div>
             <div>
               <label for="cpwd">confirm password</label>
-              <input type="password" name="cpwd" id="cpwd" required />
+              <input
+                type="password"
+                name="cpwd"
+                id="cpwd"
+                minlength="8"
+                required
+              />
             </div>
           </fieldset>
-          <button type="submit">Create Account</button>
-          <p>Already have an account? <a href="">Log in</a></p>
         </form>
+        <button form="form" type="submit">Create Account</button>
+        <p>Already have an account? <a href="">Log in</a></p>
       </main>
     </div>
   </body>
