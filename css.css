@@ -1,0 +1,158 @@
+:root {
+  --main-margin: 40px;
+}
+@font-face {
+  font-family: "Norse";
+  src:
+    url("fonts/Norse-Bold.woff2") format("woff2"),
+    url("fonts/Norse-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Norse";
+  src:
+    url("fonts/Norse.woff2") format("woff2"),
+    url("fonts/Norse.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Inter", "Helvetica", "Arial", sans-serif;
+}
+
+/*   Side panel style  */
+.container {
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+}
+.brand-panel {
+  background-image: url(imgs/img1.avif);
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 35%;
+}
+.brand-panel .logo {
+  display: flex;
+  flex-direction: row;
+  padding: 15px 20px;
+  align-items: center;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.575);
+  margin-block: auto;
+  align-content: center;
+  justify-content: center;
+}
+.brand-panel .logo img {
+  width: 60px;
+}
+.brand-panel .logo h1 {
+  font-family: "Norse", sans-serif;
+  font-weight: bold;
+  font-size: 4rem;
+}
+.sign-up-form {
+  width: 65%;
+}
+.bottom-line {
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 12px;
+}
+.bottom-line a {
+  color: white;
+}
+/* Brand panel style */
+main {
+  background-color: #f5f5f5;
+}
+main p:first-child {
+  margin-top: 80px;
+  line-height: 1.5;
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: var(--main-margin);
+}
+main p span {
+  display: block;
+  margin-top: 20px;
+}
+
+main form {
+  background-color: white;
+  padding-left: var(--main-margin);
+}
+fieldset {
+  border: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5%;
+  text-transform: uppercase;
+}
+main form legend {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+fieldset div {
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+fieldset div label {
+  color: #374151;
+  font-weight: 700;
+  font-size: 0.75rem;
+}
+fieldset div input {
+  padding: 10px;
+  outline: none;
+  border: 1px solid #e5e7eb;
+  border-radius: 5px;
+  width: 300px;
+}
+main div input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.2);
+}
+main div input:user-invalid {
+  border: 1px solid red;
+}
+main button {
+  background-color: #596d48;
+  border-style: none;
+  color: white;
+  padding: 10px 40px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 1rem;
+  margin: var(--main-margin);
+  cursor: pointer;
+}
+main button:hover {
+  opacity: 0.9;
+}
+main p:last-child {
+  font-size: 0.95rem;
+
+  margin-left: var(--main-margin);
+}
+main p:last-child a {
+  color: red;
+  font-weight: bold;
+  text-decoration: none;
+}
